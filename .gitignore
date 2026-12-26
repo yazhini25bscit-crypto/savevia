@@ -8,6 +8,7 @@
 **/.flutter-plugins-dependencies
 *.cache.dill*
 *.apk
+!apk/savevia-1.0.0.apk
 *.aab
 
 # Session logs stay local; the folder is kept via .gitkeep
