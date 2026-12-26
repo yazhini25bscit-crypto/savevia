@@ -4,6 +4,23 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [6fb9949] - 2026-12-26 09:53:47 IST
+
+- **Progression**: `0ba6f15` --> `6fb9949`
+- **Old Commit Hash**: `0ba6f15`
+- **New Commit Hash**: `6fb9949`
+- **Timestamp (IST)**: `2026-12-26 09:53:47 IST`
+- **Commit Message**: `build(apk): track Savevia release APK v1.0.0 via Git LFS`
+
+### Progression Summary
+Configured Git LFS tracking for apk/*.apk in .gitattributes and allowed apk/savevia-1.0.0.apk in .gitignore.
+Committed Savevia release APK v1.0.0 (52.8 MB) as a Git LFS object so it can be downloaded directly from GitHub.
+
+### Keylogger Report
+Synced release APK v1.0.0 via Git LFS in response to user request for a valid hosted APK link.
+
+---
+
 ## [5ddb08f] - 2026-12-25 19:54:03 IST
 
 - **Progression**: `0bc95d4` --> `5ddb08f`
